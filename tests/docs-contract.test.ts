@@ -100,6 +100,7 @@ it("discloses a not-yet-active, read-only pilot with a private, summary-only des
   expect(pilot).toContain("would not read calendar descriptions, locations or attendees, or task notes or linked content");
   expect(pilot).toContain("A task without a due date is not overdue");
   expect(pilot).toContain("Raw source records are not logged or sent to a cloud model");
+  expect(pilot).toContain("Both the Monday digest and separate urgent alerts would contain only minimal summaries, never original email text, subject lines or attachments");
   expect(pilot).toContain("ends after two weeks unless separately approved");
   expect(pilot).toContain("Only the minimum necessary summary would go to the owner's private Bot Chat");
   expect(pilot).toContain("No summary would be sent if the private delivery path or any model provider used for delivery is unsuitable or unverified");
